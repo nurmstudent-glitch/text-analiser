@@ -4,7 +4,7 @@ A Python program that reads a text file and produces a linguistic and readabilit
 
 - **Presentation:** PASTE_PRESENTATION_LINK_HERE
 - **Video demo:** PASTE_VIDEO_LINK_HERE
-- **Author:** YOUR_NAME
+- **Author:** Abdusaminov Nurmukhammad
 
 ## Overview
 
