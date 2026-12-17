@@ -1,4 +1,4 @@
-"""Run every test: tests/input_XX.txt -> compare with tests/output_XX.txt."""
+"""Run all Text Analyzer tests from the project root."""
 
 import glob
 import os
@@ -8,16 +8,30 @@ from text_analyzer import analyze_file, read_file
 
 def run_all_tests():
     passed = 0
-    input_files = sorted(glob.glob("tests/input_*.txt"))
-    os.makedirs("output", exist_ok=True)
+    input_files = sorted(glob.glob("input_*.txt"))
+
+    if not input_files:
+        print("No input files found.")
+        return
+
     for input_path in input_files:
-        number = os.path.basename(input_path)[len("input_"):-len(".txt")]
-        expected_path = f"tests/output_{number}.txt"
-        actual_path = f"output/actual_{number}.txt"
-        actual = analyze_file(input_path, actual_path)
-        ok = actual == read_file(expected_path)
-        passed += ok
-        print(f"Test {number}: {'PASS' if ok else 'FAIL'}")
+        number = os.path.basename(input_path)[6:-4]
+        expected_path = f"output_{number}.txt"
+        actual_path = f"actual_{number}.txt"
+
+        try:
+            actual = analyze_file(input_path, actual_path)
+            expected = read_file(expected_path)
+
+            if actual == expected:
+                print(f"Test {number}: PASS")
+                passed += 1
+            else:
+                print(f"Test {number}: FAIL")
+
+        except FileNotFoundError as error:
+            print(f"Test {number}: ERROR - {error}")
+
     print(f"\n{passed}/{len(input_files)} tests passed")
 
 
