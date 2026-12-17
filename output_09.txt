@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 189
+Characters (no spaces): 177
+Words: 13
+Sentences: 2
+Syllables: 68
+Average words per sentence: 6.5
+Average syllables per word: 5.23
+Flesch Reading Ease: -242.29
+Flesch-Kincaid Grade Level: 48.67
+Reading level: Very difficult
+Longest word: interdisciplinary
+Top words: collaboration (1), comprehensive (1), considerable (1), contemporary (1), demonstrate (1)
+Top bigrams: none
+Top trigrams: none

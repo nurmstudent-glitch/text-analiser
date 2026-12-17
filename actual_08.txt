@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 86
+Characters (no spaces): 71
+Words: 16
+Sentences: 5
+Syllables: 25
+Average words per sentence: 3.2
+Average syllables per word: 1.56
+Flesch Reading Ease: 71.4
+Flesch-Kincaid Grade Level: 4.1
+Reading level: Fairly easy
+Longest word: everything
+Top words: data (5), good (3), wins (2), again (1), everything (1)
+Top bigrams: data is (3), good data (3), data wins (2)
+Top trigrams: good data wins (2)

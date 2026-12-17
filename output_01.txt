@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 92
+Characters (no spaces): 72
+Words: 21
+Sentences: 3
+Syllables: 25
+Average words per sentence: 7.0
+Average syllables per word: 1.19
+Flesch Reading Ease: 99.02
+Flesch-Kincaid Grade Level: 1.19
+Reading level: Very easy
+Longest word: everyone
+Top words: cat (1), day (1), dog (1), everyone (1), happy (1)
+Top bigrams: none
+Top trigrams: none

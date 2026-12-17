@@ -1,0 +1,7 @@
+First line of the text.
+
+   Second paragraph   has   extra    spaces!
+Is this the third sentence?
+
+
+Yes, it is.

@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 5
+Characters (no spaces): 5
+Words: 1
+Sentences: 1
+Syllables: 2
+Average words per sentence: 1.0
+Average syllables per word: 2.0
+Flesch Reading Ease: 36.62
+Flesch-Kincaid Grade Level: 8.4
+Reading level: Difficult
+Longest word: hello
+Top words: hello (1)
+Top bigrams: none
+Top trigrams: none

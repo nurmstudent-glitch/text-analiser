@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 19
+Characters (no spaces): 15
+Words: 0
+Sentences: 0
+Syllables: 0
+Average words per sentence: 0.0
+Average syllables per word: 0.0
+Flesch Reading Ease: N/A
+Flesch-Kincaid Grade Level: N/A
+Reading level: N/A
+Longest word: none
+Top words: none
+Top bigrams: none
+Top trigrams: none

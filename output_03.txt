@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 104
+Characters (no spaces): 85
+Words: 17
+Sentences: 3
+Syllables: 24
+Average words per sentence: 5.67
+Average syllables per word: 1.41
+Flesch Reading Ease: 81.65
+Flesch-Kincaid Grade Level: 3.28
+Reading level: Easy
+Longest word: percent
+Top words: higher (1), nobody (1), noticed (1), percent (1), pi (1)
+Top bigrams: none
+Top trigrams: none

@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 106
+Characters (no spaces): 87
+Words: 21
+Sentences: 3
+Syllables: 22
+Average words per sentence: 7.0
+Average syllables per word: 1.05
+Flesch Reading Ease: 111.1
+Flesch-Kincaid Grade Level: -0.5
+Reading level: Very easy
+Longest word: discussed
+Top words: agreed (1), apples (1), discussed (1), dr (1), e (1)
+Top bigrams: none
+Top trigrams: none

@@ -1,0 +1,15 @@
+=== TEXT ANALYSIS REPORT ===
+Characters (with spaces): 71
+Characters (no spaces): 59
+Words: 13
+Sentences: 5
+Syllables: 14
+Average words per sentence: 2.6
+Average syllables per word: 1.08
+Flesch Reading Ease: 113.09
+Flesch-Kincaid Grade Level: -1.87
+Reading level: Very easy
+Longest word: arrived
+Top words: maybe (2), am (1), arrived (1), left (1), sure (1)
+Top bigrams: none
+Top trigrams: none
